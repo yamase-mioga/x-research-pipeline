@@ -4,6 +4,8 @@ A working pipeline that lets a personal AI agent **read X (Twitter) without a lo
 
 Built and run daily by Takumi, an indie builder in Japan, inside the personal AI agent he uses every day.
 
+Builder on X: [@yamase_mioga](https://x.com/yamase_mioga) — proof post (pinned): https://x.com/yamase_mioga/status/2129874208528478393
+
 ## What it does
 
 Input: an X status URL, or a question about what people are saying on X.
